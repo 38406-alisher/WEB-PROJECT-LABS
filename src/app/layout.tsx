@@ -34,6 +34,9 @@ export default function RootLayout({
           <Link href="/courses" className="px-4 py-2 rounded-lg font-bold text-slate-700 hover:bg-amber-100/60 hover:text-amber-900 transition-colors">
             Courses
           </Link>
+          <Link href="/filter" className="px-4 py-2 rounded-lg font-bold text-slate-700 hover:bg-amber-100/60 hover:text-amber-900 transition-colors">
+            Filter
+          </Link>
           <Link href="/about" className="px-4 py-2 rounded-lg font-bold text-slate-700 hover:bg-amber-100/60 hover:text-amber-900 transition-colors">
             About
           </Link>
